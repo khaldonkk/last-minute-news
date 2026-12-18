@@ -1,5 +1,15 @@
 [
   {
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "published": "2026-12-17T21:01:55-05:00",
+    "source": "The Verge",
+    "category": "تقنية",
+    "lang": "en",
+    "fetched_at": 1797585639
+  },
+  {
     "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
     "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
     "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
@@ -7,7 +17,7 @@
     "source": "The Verge",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
@@ -17,7 +27,7 @@
     "source": "The Verge",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Netflix will stream the World Cup in 2030 and 2034",
@@ -27,17 +37,27 @@
     "source": "The Verge",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-    "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab [&#8230;]",
-    "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-    "published": "2026-12-17T17:00:03-05:00",
-    "source": "The Verge",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+    "source": "TechCrunch",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+    "source": "TechCrunch",
+    "category": "تقنية",
+    "lang": "en",
+    "fetched_at": 1797585639
   },
   {
     "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
@@ -47,7 +67,7 @@
     "source": "TechCrunch",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -57,27 +77,7 @@
     "source": "TechCrunch",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-    "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-    "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-    "published": "Thu, 17 Dec 2026 21:03:48 +0000",
-    "source": "TechCrunch",
-    "category": "تقنية",
-    "lang": "en",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "published": "Thu, 17 Dec 2026 20:58:38 +0000",
-    "source": "TechCrunch",
-    "category": "أمن سيبراني",
-    "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
@@ -87,7 +87,7 @@
     "source": "Ars Technica",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Celebrate the holidays with this nanoscale Christmas tree",
@@ -97,7 +97,7 @@
     "source": "Ars Technica",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
@@ -107,7 +107,7 @@
     "source": "Ars Technica",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
@@ -117,7 +117,7 @@
     "source": "Ars Technica",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
@@ -127,7 +127,7 @@
     "source": "Wired",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
@@ -137,7 +137,7 @@
     "source": "Wired",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
@@ -147,7 +147,7 @@
     "source": "Wired",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
@@ -157,7 +157,7 @@
     "source": "Wired",
     "category": "تقنية",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
@@ -167,7 +167,7 @@
     "source": "Dark Reading",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
@@ -177,7 +177,7 @@
     "source": "Dark Reading",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -187,7 +187,7 @@
     "source": "Dark Reading",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -197,7 +197,27 @@
     "source": "Dark Reading",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "published": "Fri, 18 Dec 2026 04:16:32 -0500",
+    "source": "BleepingComputer",
+    "category": "أمن سيبراني",
+    "lang": "en",
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "1Password links November security breach to fake job interview",
+    "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "published": "Fri, 18 Dec 2026 03:13:51 -0500",
+    "source": "BleepingComputer",
+    "category": "أمن سيبراني",
+    "lang": "en",
+    "fetched_at": 1797585639
   },
   {
     "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -207,7 +227,7 @@
     "source": "BleepingComputer",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Redis suffers security breach exposing customer database backups",
@@ -217,67 +237,67 @@
     "source": "BleepingComputer",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "Germany sends Android device alerts to Keenadu malware victims",
-    "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-    "published": "Thu, 17 Dec 2026 12:32:37 -0500",
-    "source": "BleepingComputer",
-    "category": "أمن سيبراني",
-    "lang": "en",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-    "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-    "published": "Thu, 17 Dec 2026 11:38:25 -0500",
-    "source": "BleepingComputer",
-    "category": "أمن سيبراني",
-    "lang": "en",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.\n\nThe project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-    "published": "Fri, 18 Dec 2026 01:18:21 +0530",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "published": "Fri, 18 Dec 2026 14:26:08 +0530",
     "source": "The Hacker News",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
-    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-    "published": "Fri, 18 Dec 2026 00:25:47 +0530",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
+    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "published": "Fri, 18 Dec 2026 11:34:58 +0530",
     "source": "The Hacker News",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-    "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
-    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-    "published": "Thu, 17 Dec 2026 20:25:00 +0530",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "published": "Fri, 18 Dec 2026 11:30:54 +0530",
     "source": "The Hacker News",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-    "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.\n\nAt the heart of the attack lie AI agent skills,",
-    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-    "published": "Thu, 17 Dec 2026 20:19:19 +0530",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.\n\n\"",
+    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "published": "Fri, 18 Dec 2026 10:51:43 +0530",
     "source": "The Hacker News",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+    "summary": "<p>Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.</p>\n<p>The post <a href=\"https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/\">Barracuda Warns of Third Exploited ESG Vulnerability Since November</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "published": "Fri, 18 Dec 2026 09:12:30 +0000",
+    "source": "SecurityWeek",
+    "category": "أمن سيبراني",
+    "lang": "en",
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+    "summary": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.</p>\n<p>The post <a href=\"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/\">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "published": "Fri, 18 Dec 2026 09:06:31 +0000",
+    "source": "SecurityWeek",
+    "category": "أمن سيبراني",
+    "lang": "en",
+    "fetched_at": 1797585639
   },
   {
     "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
@@ -287,7 +307,7 @@
     "source": "SecurityWeek",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Redis Development Systems Hacked, Customer Data Exposed",
@@ -297,107 +317,47 @@
     "source": "SecurityWeek",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-    "summary": "<p>Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.</p>\n<p>The post <a href=\"https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/\">US Justice Department Reportedly Hacked via NemesIIS Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-    "published": "Thu, 17 Dec 2026 12:34:51 +0000",
-    "source": "SecurityWeek",
-    "category": "أمن سيبراني",
-    "lang": "en",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-    "summary": "<p>Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/\">Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-    "published": "Thu, 17 Dec 2026 11:53:15 +0000",
-    "source": "SecurityWeek",
-    "category": "أمن سيبراني",
-    "lang": "en",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
-    "summary": "<p>Ironscales announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees&#8217; own accounts, long-time vendors and outbound mail. AI assistants now read, summarize and act on employees&#8217; email, and attackers have started writing email for them: hidden text a person never sees, telling &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/\" rel=\"nofollow\">More <span class=\"meta-nav\">&#8594;</span></a></p>\n<p>The post <a href=\"https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/\">Ironscales Agentic Shield quarantines emails carrying prompt injection</a> appeared first on <a href=\"https://www.helpnetsecurity.com\">Help Net Security</a>.</p>",
-    "link": "https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/",
-    "published": "Thu, 17 Dec 2026 14:39:18 +0000",
+    "title": "The scam invoice that got almost everything right",
+    "summary": "<p>In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead. Skean explains how the attacker likely pieced together the details from a networking profile, business filings, permit records and a licensing directory. He ranks where scammers &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/\" rel=\"nofollow\">More <span class=\"meta-nav\">&#8594;</span></a></p>\n<p>The post <a href=\"https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/\">The scam invoice that got almost everything right</a> appeared first on <a href=\"https://www.helpnetsecurity.com\">Help Net Security</a>.</p>",
+    "link": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
+    "published": "Fri, 18 Dec 2026 06:30:04 +0000",
     "source": "HelpNetSecurity",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
-    "summary": "<p>A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came onto the researchers&#8217; radar in mid-March 2026, when it hit the same organization with an earlier bootkit-style tool meant to &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/\" rel=\"nofollow\">More <span class=\"meta-nav\">&#8594;</span></a></p>\n<p>The post <a href=\"https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/\">Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties</a> appeared first on <a href=\"https://www.helpnetsecurity.com\">Help Net Security</a>.</p>",
-    "link": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
-    "published": "Thu, 17 Dec 2026 14:14:07 +0000",
+    "title": "Three controls to consider for third-party vendor risk",
+    "summary": "<p>In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but the software keeps changing after that. He covers three controls. The first is monitoring, which means asking what changed and checking what you download. The second is contract clauses that set deadlines for incident notices. The third is access &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/\" rel=\"nofollow\">More <span class=\"meta-nav\">&#8594;</span></a></p>\n<p>The post <a href=\"https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/\">Three controls to consider for third-party vendor risk</a> appeared first on <a href=\"https://www.helpnetsecurity.com\">Help Net Security</a>.</p>",
+    "link": "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/",
+    "published": "Fri, 18 Dec 2026 06:00:16 +0000",
     "source": "HelpNetSecurity",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
-    "summary": "<p>Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security. Approval at deployment, however, settles only part of the risk. The harder question is what that agent does once it is &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/\" rel=\"nofollow\">More <span class=\"meta-nav\">&#8594;</span></a></p>\n<p>The post <a href=\"https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/\">Rein Security partners with E2B to bring runtime protection to sandboxed AI agents</a> appeared first on <a href=\"https://www.helpnetsecurity.com\">Help Net Security</a>.</p>",
-    "link": "https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/",
-    "published": "Thu, 17 Dec 2026 14:00:05 +0000",
+    "title": "Old OT vulnerabilities can stay dangerous for years",
+    "summary": "<p>Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after they became public. Researchers worked from the records of CISA, the federal cybersecurity agency, which keeps a catalog of vulnerabilities known to have been exploited. The catalog covers &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/\" rel=\"nofollow\">More <span class=\"meta-nav\">&#8594;</span></a></p>\n<p>The post <a href=\"https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/\">Old OT vulnerabilities can stay dangerous for years</a> appeared first on <a href=\"https://www.helpnetsecurity.com\">Help Net Security</a>.</p>",
+    "link": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
+    "published": "Fri, 18 Dec 2026 05:30:07 +0000",
     "source": "HelpNetSecurity",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
-    "summary": "<p>Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. &#8220;This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/\" rel=\"nofollow\">More <span class=\"meta-nav\">&#8594;</span></a></p>\n<p>The post <a href=\"https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/\">Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)</a> appeared first on <a href=\"https://www.helpnetsecurity.com\">Help Net Security</a>.</p>",
-    "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
-    "published": "Thu, 17 Dec 2026 12:30:04 +0000",
+    "title": "Steal a session and many ZTNA setups won’t ask who you are again",
+    "summary": "<p>Many companies that have moved to zero trust network access, or ZTNA, still run it a lot like the VPN it was meant to replace. They check who you are at the door, then leave you alone for the rest of the visit. A thief who steals your session gets the same courtesy. Versa surveyed 293 security and IT leaders whose organizations have at least some ZTNA in place. The idea behind the technology is &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/\" rel=\"nofollow\">More <span class=\"meta-nav\">&#8594;</span></a></p>\n<p>The post <a href=\"https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/\">Steal a session and many ZTNA setups won&#8217;t ask who you are again</a> appeared first on <a href=\"https://www.helpnetsecurity.com\">Help Net Security</a>.</p>",
+    "link": "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/",
+    "published": "Fri, 18 Dec 2026 05:00:58 +0000",
     "source": "HelpNetSecurity",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
-    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "published": "Wed, 16 Dec 2026 03:00:29 +0000",
-    "source": "Krebs on Security",
-    "category": "أمن سيبراني",
-    "lang": "en",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
-    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-    "published": "Fri, 11 Dec 2026 13:07:34 +0000",
-    "source": "Krebs on Security",
-    "category": "أمن سيبراني",
-    "lang": "en",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-    "published": "Wed, 09 Dec 2026 00:42:14 +0000",
-    "source": "Krebs on Security",
-    "category": "أمن سيبراني",
-    "lang": "en",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "Lawmakers Probe Data Security at ID Verification Firms",
-    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
-    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-    "published": "Wed, 02 Dec 2026 15:17:48 +0000",
-    "source": "Krebs on Security",
-    "category": "أمن سيبراني",
-    "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "New Cryptanalytic Results Against ECC",
@@ -407,7 +367,7 @@
     "source": "Bruce Schneier",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Hacking the Law",
@@ -417,7 +377,7 @@
     "source": "Bruce Schneier",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "AI Recovers Typing from Audio",
@@ -427,7 +387,7 @@
     "source": "Bruce Schneier",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Upcoming Speaking Engagements",
@@ -437,7 +397,7 @@
     "source": "Bruce Schneier",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Student Loan Breach Exposes 2.5M Records",
@@ -447,7 +407,7 @@
     "source": "Threatpost",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Watering Hole Attacks Push ScanBox Keylogger",
@@ -457,7 +417,7 @@
     "source": "Threatpost",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Tentacles of ‘0ktapus’ Threat Group Victimize 130 Firms",
@@ -467,7 +427,7 @@
     "source": "Threatpost",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "Ransomware Attacks are on the Rise",
@@ -477,7 +437,27 @@
     "source": "Threatpost",
     "category": "أمن سيبراني",
     "lang": "en",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "مورينيو يشيد بإندريك.. والبرازيلي يرد بطلب الرحيل",
+    "summary": "تمسك المهاجم البرازيلي إندريك برغبته في الرحيل عن ريال مدريد الإسباني، بسبب قلة مشاركاته في المباريات، رغم إشادة مدربه البرتغالي جوزيه مورينيو بأدائه في كأس ملك إسبانيا.",
+    "link": "https://www.skynewsarabia.com/sport/1912124-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88-%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D8%A5%D9%86%D8%AF%D8%B1%D9%8A%D9%83-%D9%88%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84%D9%8A-%D9%8A%D8%B1%D8%AF-%D8%A8%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84",
+    "published": "Fri, 18 Dec 2026 07:03:57 GMT",
+    "source": "سکای رياضة",
+    "category": "رياضة",
+    "lang": "ar",
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "ريال مدريد وبيلباو يتأهلان لدور الـ16 بكأس ملك إسبانيا",
+    "summary": "تأهل ريال مدريد إلى دور الـ16 من بطولة كأس ملك إسبانيا لكرة القدم، بعدما تغلب على ريال أفيلا، المنافس في دوري الدرجة الرابعة، بنتيجة 3-1، الخميس، في دور الـ32، فيما اكتسح أتلتيك بيلباو ضيفه غرناطة، المنافس في الدرجة الثانية، بسداسية نظيفة.",
+    "link": "https://www.skynewsarabia.com/sport/1912071-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%88%D8%A8%D9%8A%D9%84%D8%A8%D8%A7%D9%88-%D9%8A%D8%AA%D8%A3%D9%87%D9%84%D8%A7%D9%86-%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%8416-%D8%A8%D9%83%D8%A3%D8%B3-%D9%85%D9%84%D9%83-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7",
+    "published": "Fri, 18 Dec 2026 00:35:48 GMT",
+    "source": "سکای رياضة",
+    "category": "رياضة",
+    "lang": "ar",
+    "fetched_at": 1797585639
   },
   {
     "title": "للمرة الثالثة.. لصوص يقتحمون منزل لاعب برشلونة كوندي",
@@ -487,7 +467,7 @@
     "source": "سکای رياضة",
     "category": "رياضة",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "\"ميسي المغرب\" يجذب اهتمام 6 أندية أوروبية",
@@ -497,27 +477,37 @@
     "source": "سکای رياضة",
     "category": "رياضة",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "اشتباك دامٍ وطرد تاريخي في كأس إيطاليا.. ماذا حدث؟",
-    "summary": "تعرض لاعب نابولي، الاسكتلندي سكوت مكتوميناي، للطرد للمرة الأولى في مسيرته الاحترافية مع فرق الكبار، بعدما تحولت اللحظات الأخيرة من مواجهة فريقه أمام فيورنتينا في كأس إيطاليا إلى مشاهد من الفوضى.",
-    "link": "https://www.skynewsarabia.com/sport/1911958-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83-%D8%AF%D8%A7%D9%85-%D9%88%D8%B7%D8%B1%D8%AF-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%AD%D8%AF%D8%AB",
-    "published": "Thu, 17 Dec 2026 11:38:43 GMT",
-    "source": "سکای رياضة",
-    "category": "رياضة",
+    "title": "نتفليكس تفوز بحقوق بث كأس العالم 2030 و2034 في أميركا",
+    "summary": "أعلن الاتحاد الدولي لكرة القدم (فيفا) رسميًا أمس الخميس أن شركة نتفليكس قد فازت بحقوق البث المباشر في الولايات المتحدة لكأس العالم للرجال لعامي 2030 و2034.",
+    "link": "https://www.skynewsarabia.com/business/1912149-%D9%86%D8%AA%D9%81%D9%84%D9%8A%D9%83%D8%B3-%D8%AA%D9%81%D9%88%D8%B2-%D8%A8%D8%AD%D9%82%D9%88%D9%82-%D8%A8%D8%AB-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-2030-%D9%882034-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
+    "published": "Fri, 18 Dec 2026 08:49:55 GMT",
+    "source": "سکای اقتصاد",
+    "category": "اقتصاد",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "كشف كواليس جراحة محمود الخطيب.. وتوجيه من السيسي",
-    "summary": "اطمأن الرئيس المصري عبد الفتاح السيسي، الخميس، على الحالة الصحية لرئيس النادي الأهلي محمود الخطيب، بعد خضوعه لجراحة دقيقة لاستئصال ورم في البنكرياس بأحد المستشفيات الألمانية.",
-    "link": "https://www.skynewsarabia.com/sport/1911908-%D9%83%D8%B4%D9%81-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8-%D9%88%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A",
-    "published": "Thu, 17 Dec 2026 08:33:26 GMT",
-    "source": "سکای رياضة",
-    "category": "رياضة",
+    "title": "في خطوة متوقعة.. بنك اليابان يرفع سعر الفائدة إلى 1.5%",
+    "summary": "رفع البنك المركزي الياباني اليوم الجمعة سعر الفائدة القياسي إلى حوالي 1.5%، كما كان متوقعًا على نطاق واسع.",
+    "link": "https://www.skynewsarabia.com/business/1912128-%D8%AE%D8%B7%D9%88%D8%A9-%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D9%8A%D8%B1%D9%81%D8%B9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-1-5",
+    "published": "Fri, 18 Dec 2026 07:27:06 GMT",
+    "source": "سکای اقتصاد",
+    "category": "اقتصاد",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "أدنوك و كوميرا توسعان برنامج تمويل الموردين بالإمارات",
+    "summary": "أعلنت أدنوك عن توقيع اتفاقية طويلة الأمد مع شركة كوميرا المالية القابضة لتوسيع برنامجها لتمويل طلبات الشراء للموردين والشركات الصغيرة والمتوسطة في دولة الإمارات، وذلك عقب نجاح البرنامج التجريبي لمدة عام الذي تم إطلاقه في نوفمبر 2025.",
+    "link": "https://www.skynewsarabia.com/business/1912127-%D8%A3%D8%AF%D9%86%D9%88%D9%83-%D9%88-%D9%83%D9%88%D9%85%D9%8A%D8%B1%D8%A7-%D8%AA%D9%88%D8%B3%D8%B9%D8%A7%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%B1%D8%AF%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA",
+    "published": "Fri, 18 Dec 2026 07:22:30 GMT",
+    "source": "سکای اقتصاد",
+    "category": "اقتصاد",
+    "lang": "ar",
+    "fetched_at": 1797585639
   },
   {
     "title": "وزير التجارة الأميركي يتوقع اتهام أليس هوانغ قريباً",
@@ -527,77 +517,77 @@
     "source": "سکای اقتصاد",
     "category": "اقتصاد",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "أبل توقع صفقة بـ8.5 مليار دولار مع مايكرون لإنتاج الرقائق",
-    "summary": "أعلنت شركة أبل اتفاقاً بقيمة 8.5 مليار دولار مع شركة مايكرون تكنولوجي، لتعزيز إنتاج رقائق الذاكرة داخل الولايات المتحدة، في وقت تواجه فيه صناعة الإلكترونيات أزمة نقص عالمية في هذه المكونات وارتفاعاً في تكاليفها.",
-    "link": "https://www.skynewsarabia.com/business/1912007-%D8%A3%D8%A8%D9%84-%D8%AA%D9%88%D9%82%D8%B9-%D8%B5%D9%81%D9%82%D8%A9-%D8%A88-5-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D9%86-%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82",
-    "published": "Thu, 17 Dec 2026 14:52:21 GMT",
-    "source": "سکای اقتصاد",
-    "category": "اقتصاد",
-    "lang": "ar",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "مايكروسوفت: الذكاء الاصطناعي لن ينهي دور الإنسان",
-    "summary": "ماذا لو بدأت التكنولوجيا التي صنعناها لتفهمنا تتحدث مع بعضها بلغة لا نفهمها؟ ليس هذا مشهداً من الخيال العلمي، بل أحد السيناريوهات التي بدأت تثير القلق في عالم الذكاء الاصطناعي.",
-    "link": "https://www.skynewsarabia.com/business/1912000-%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D9%86%D9%87%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86",
-    "published": "Thu, 17 Dec 2026 14:43:40 GMT",
-    "source": "سکای اقتصاد",
-    "category": "اقتصاد",
-    "lang": "ar",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "البنك المركزي المصري يبقي أسعار الفائدة دون تغيير",
-    "summary": "أبقى البنك المركزي المصري على أسعار الفائدة الرئيسية دون تغيير الخميس، ليوقف بذلك دورة التشديد النقدي بعد أن رفع تكاليف الاقتراض في اجتماعه السابق.",
-    "link": "https://www.skynewsarabia.com/business/1912004-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%A8%D9%82%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1",
-    "published": "Thu, 17 Dec 2026 14:41:57 GMT",
-    "source": "سکای اقتصاد",
-    "category": "اقتصاد",
-    "lang": "ar",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "الأردن يقر أكبر موازنة في تاريخه بـ 19.3 مليار دولار",
-    "summary": "أقر مجلس النواب الأردني، الخميس، مشروع قانون الموازنة العامة للسنة المالية 2027، بإجمالي نفقات يقدر بنحو 19.37 مليار دولار، لتكون الأكبر في تاريخ المملكة.",
-    "link": "https://rtarabic.com/business/1865008-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D9%82%D8%B1-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%81%D9%8A-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87-%D8%A8%D9%80-193-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1/",
-    "published": "Thu, 17 Dec 2026 20:06:23 +0000",
+    "title": "\"يوم تاريخي لأمريكا\" .. حين يكون إقصاء المنافس بديلا لمجاراته",
+    "summary": "أقر الكونغرس الأمريكي مشروع قانون يحظر السيارات المرتبطة بالصين لمدة 15 عاما على الأقل، وسط توافق نادر بين الجمهوريين والديمقراطيين وانتقادات من بكين التي ترى في الخطوة تسييسا.",
+    "link": "https://rtarabic.com/business/1865125-%D9%86%D8%A7%D8%A6%D8%A8%D8%A9-%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9-%D9%8A%D9%88%D9%85-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/",
+    "published": "Fri, 18 Dec 2026 07:55:03 +0000",
     "source": "روسيا اليوم اقتصاد",
     "category": "اقتصاد",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "البنك المركزي المصري يثبت أسعار الفائدة",
-    "summary": "قرر البنك المركزي المصري، الإبقاء على أسعار العائد الأساسية دون تغيير، في ضوء تقييم اللجنة لآخر تطورات معدلات التضخم وحالة عدم اليقين المحيطة بتوقعاته خلال الفترة المقبلة.",
-    "link": "https://rtarabic.com/business/1864937-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%AB%D8%A8%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9/",
-    "published": "Thu, 17 Dec 2026 15:47:23 +0000",
+    "title": "الذهب يدفع ثمن التضخم ويتجه لتسجيل أسوأ أداء سنوي منذ 2013",
+    "summary": "تراجعت أسعار الذهب اليوم الجمعة متجهة نحو تسجيل ثاني خسارة أسبوعية على التوالي، وسط تنامي توقعات رفع أسعار الفائدة الأمريكية خلال العام المقبل في ظل استمرار الضغوط التضخمية.",
+    "link": "https://rtarabic.com/business/1865111-%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D8%A9-%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%8A%D8%B4%D8%B9%D9%84-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B4%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A/",
+    "published": "Fri, 18 Dec 2026 07:30:25 +0000",
     "source": "روسيا اليوم اقتصاد",
     "category": "اقتصاد",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "واشنطن تحدد سقف مبيعات الرقائق للصين عند \"إتش200\"",
-    "summary": "كشف وزير الخزانة الأمريكي سكوت بيسنت، الأربعاء، أن الولايات المتحدة لن تسمح بتصدير رقائق للذكاء الاصطناعي إلى الصين تفوق في تطورها شريحة \"إتش200\" من شركة \"إنفيديا\".",
-    "link": "https://rtarabic.com/business/1864929-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AD%D8%AF%D8%AF-%D8%B3%D9%82%D9%81-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D9%84%D9%84%D8%B5%D9%8A%D9%86-%D8%B9%D9%86%D8%AF-%D8%A5%D8%AA%D8%B4200/",
-    "published": "Thu, 17 Dec 2026 15:34:02 +0000",
+    "title": "حين تدفع أمريكا ثمن قوة عملتها",
+    "summary": "هبط مؤشر الدولار اليوم غير أن العملة الأمريكية لا تزال قرب ذروة 21 شهرا، وهو ما يُبقي الاقتصاد الأمريكي تحت ضغط الدولار القوي.",
+    "link": "https://rtarabic.com/business/1865104-%D8%AD%D9%8A%D9%86-%D8%AA%D8%AF%D9%81%D8%B9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%AB%D9%85%D9%86-%D9%82%D9%88%D8%A9-%D8%B9%D9%85%D9%84%D8%AA%D9%87%D8%A7/",
+    "published": "Fri, 18 Dec 2026 07:13:18 +0000",
     "source": "روسيا اليوم اقتصاد",
     "category": "اقتصاد",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "\"تيك توك\" في مواجهة غرامة أوروبية قياسية بسبب تصميمه الإدماني",
-    "summary": "فرض الاتحاد الأوروبي، الخميس، غرامة قياسية بلغت 1.9 مليار يورو على منصة \"تيك توك\"، بتهمة إلحاق \"الأذى\" بمستخدميه، ولا سيما القصر، من خلال ميزات مصممة لـ\"إدمان\" التصفح.",
-    "link": "https://rtarabic.com/business/1864904-%D8%AA%D9%8A%D9%83-%D8%AA%D9%88%D9%83-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%AA%D8%B5%D9%85%D9%8A%D9%85%D9%87-%D8%A7%D9%84%D8%A5%D8%AF%D9%85%D8%A7%D9%86%D9%8A/",
-    "published": "Thu, 17 Dec 2026 14:27:26 +0000",
+    "title": "أسعار النفط تتجه لمكاسب أسبوعية 5%.. هجمات الخليج تشعل مخاوف الإمدادات",
+    "summary": "تراجعت أسعار النفط، اليوم الجمعة، ورغم ذلك تتجه الأسعار لتسجيل زيادة بنسبة 5% هذا الأسبوع، إذ أدى تصاعد الهجمات على ناقلات النفط في الخليج إلى تجدد المخاوف ‌إزاء اضطراب الإمدادات.",
+    "link": "https://rtarabic.com/business/1865094-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%AA%D8%AA%D8%AC%D9%87-%D9%84%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D8%A9-5-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%AA%D8%B4%D8%B9%D9%84-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A7%D9%84%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA/",
+    "published": "Fri, 18 Dec 2026 06:53:57 +0000",
     "source": "روسيا اليوم اقتصاد",
     "category": "اقتصاد",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "\"لا تزعجوا الفراعنة\".. المومياوات المصرية تختفي من المتاحف",
+    "summary": "تشهد المؤسسات المتحفية في أوروبا وأميركا الشمالية تحولاً متسارعاً في سياسات عرض الرفات البشري، إذ أقدمت متاحف بارزة على إزالة المومياوات المصرية القديمة من قاعات العرض العام أو حجبها بأغطية خاصة، استجابةً لمعايير أخلاقية متصاعدة تدعو إلى صون كرامة الموتى واحترام خصوصيتهم.",
+    "link": "https://www.skynewsarabia.com/varieties/1912101-%D9%84%D8%A7-%D8%AA%D8%B2%D8%B9%D8%AC%D9%88%D8%A7-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%B9%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D9%85%D9%8A%D8%A7%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AE%D8%AA%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81",
+    "published": "Fri, 18 Dec 2026 05:58:20 GMT",
+    "source": "سکای منوعات",
+    "category": "صحة",
+    "lang": "ar",
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "عروض رأس السنة.. \"حيل رقمية\" قد تكلفك أموالك",
+    "summary": "مع تصاعد وتيرة التسوق الإلكتروني خلال مواسم الأعياد والتخفيضات، تتسع في المقابل دائرة المخاطر المرتبطة بالاحتيال الرقمي، في ظل تطور الأدوات التكنولوجية التي باتت تتيح للمحتالين تصميم حملات إعلانية أكثر إقناعا وقدرة على استهداف المستخدمين.",
+    "link": "https://www.skynewsarabia.com/varieties/1912097-%D8%B9%D8%B1%D9%88%D8%B6-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%AD%D9%8A%D9%84-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%AA%D9%83%D9%84%D9%81%D9%83-%D8%A3%D9%85%D9%88%D8%A7%D9%84%D9%83",
+    "published": "Fri, 18 Dec 2026 05:40:38 GMT",
+    "source": "سکای منوعات",
+    "category": "صحة",
+    "lang": "ar",
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "دعوى ضد ماسك و\"سبيس إكس\" بسبب وفاة مستخدم لـ\"غروك\"",
+    "summary": "رفع رجل من ولاية ماريلاند دعوى قضائية ضد إيلون ماسك وشركة \"سبيس إكس إيه آي\" المملوكة له، على خلفية مزاعم بأن روبوت الدردشة \"غروك\" دفعه إلى المقامرة حتى تراكمت عليه الديون، قبل أن يقدم له إرشادات بشأن الانتحار.",
+    "link": "https://www.skynewsarabia.com/varieties/1912079-%D8%AF%D8%B9%D9%88%D9%89-%D8%B6%D8%AF-%D9%85%D8%A7%D8%B3%D9%83-%D9%88-%D8%B3%D8%A8%D9%8A%D8%B3-%D8%A5%D9%83%D8%B3-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D9%84-%D8%BA%D8%B1%D9%88%D9%83",
+    "published": "Fri, 18 Dec 2026 02:58:03 GMT",
+    "source": "سکای منوعات",
+    "category": "صحة",
+    "lang": "ar",
+    "fetched_at": 1797585639
   },
   {
     "title": "بسبب \"شهادة كاذبة\".. السجن مع وقف التنفيذ لوزير ألماني",
@@ -607,127 +597,107 @@
     "source": "سکای منوعات",
     "category": "صحة",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "ضلت طريقها.. سيارة تسلا تفاجئ رواد شاطئ ميامي",
-    "summary": "انحرفت سيارة أجرة ذاتية القيادة من طراز \"تسلا سايبركاب\" عن مسارها، الأربعاء، لتسلك ممشى مطلا على الشاطئ مخصصا للمشاة وراكبي الدراجات الهوائية في ميامي بيتش بولاية فلوريدا الأميركية.",
-    "link": "https://www.skynewsarabia.com/varieties/1911963-%D8%B6%D9%84%D8%AA-%D8%B7%D8%B1%D9%8A%D9%82%D9%87%D8%A7-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B3%D9%84%D8%A7-%D8%AA%D9%81%D8%A7%D8%AC%D8%A6-%D8%B1%D9%88%D8%A7%D8%AF-%D8%B4%D8%A7%D8%B7%D8%A6-%D9%85%D9%8A%D8%A7%D9%85%D9%8A",
-    "published": "Thu, 17 Dec 2026 11:37:32 GMT",
-    "source": "سکای منوعات",
-    "category": "صحة",
+    "title": "التحالف يعلن اعتراض مسيّرتين باتجاه الرياض وتحذير أممي من \"كارثة إنسانية\" في تعز",
+    "summary": "أعلن التحالف بقيادة السعودية اعتراض مسيّرتين وصاروخين باليستيين أطلقهما الحوثيون باتجاه المملكة، وسط تحذيرات أممية من كارثة إنسانية في تعز المحاصرة.",
+    "link": "https://www.bbc.com/arabic/articles/crjwjjx5w7y3o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 07:20:21 GMT",
+    "source": "BBC عربي",
+    "category": "عالم",
     "lang": "ar",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "\"عادة غريبة\" لترامب عند تناول الطعام مع ضيوفه",
-    "summary": "كشف رئيس مجلس النواب الأميركي السابق كيفن مكارثي عن عادة غريبة يتبعها الرئيس دونالد ترامب عند تناول الطعام برفقة ضيوفه.",
-    "link": "https://www.skynewsarabia.com/varieties/1911926-%D8%B9%D8%A7%D8%AF%D8%A9-%D8%BA%D8%B1%D9%8A%D8%A8%D8%A9-%D9%84%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D9%86%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%B6%D9%8A%D9%88%D9%81%D9%87",
-    "published": "Thu, 17 Dec 2026 09:22:59 GMT",
-    "source": "سکای منوعات",
-    "category": "صحة",
-    "lang": "ar",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "غوغل تتيح للمدارس إزالة ميزات الذكاء الاصطناعي من البحث",
-    "summary": "أعلنت لجنة التجارة الفدرالية الأميركية، الأربعاء، أن شركة غوغل وافقت على دفع مليار دولار، والسماح للمدارس بإزالة ميزات الذكاء الاصطناعي من أداة البحث التابعة لها، في إطار تسوية دعاوى تتعلق بانتهاك قوانين خصوصية الأطفال.",
-    "link": "https://www.skynewsarabia.com/varieties/1911816-%D8%BA%D9%88%D8%BA%D9%84-%D8%AA%D8%AA%D9%8A%D8%AD-%D9%84%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A5%D8%B2%D8%A7%D9%84%D8%A9-%D9%85%D9%8A%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB",
-    "published": "Thu, 17 Dec 2026 00:03:52 GMT",
-    "source": "سکای منوعات",
-    "category": "صحة",
-    "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
     "title": "مجلس السلام التابع لترامب يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة",
-    "summary": "اتفاق بين مصر ومجلس السلام لتدريب نحو 3 آلاف شرطي فلسطيني في غزة.",
+    "summary": "اتفاق بين مصر ومجلس السلام لتدريب نحو ثلاثة آلاف شرطي فلسطيني في غزة.",
     "link": "https://www.bbc.com/arabic/articles/c8y5xx1339lqo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 23:40:42 GMT",
+    "published": "Fri, 18 Dec 2026 04:55:01 GMT",
     "source": "BBC عربي",
     "category": "عالم",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "ترامب يصف تجاوز الكونغرس لفيتو بشأن ملفات إبستين بأنه \"غير مفاجئ\"",
-    "summary": "قد يصبح مشروع القانون، الذي يلزم بالكشف عن المزيد من الوثائق، قانوناً نافذاً إذا صوّت الكونغرس لصالح تجاوز حق النقض (الفيتو).",
-    "link": "https://www.bbc.com/arabic/articles/cw62ppgjp25vo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 21:36:19 GMT",
+    "title": "كيف تجنّد روسيا قاصرات لتسميم جنود في أوكرانيا؟",
+    "summary": "تقول الشرطة الوطنية الأوكرانية، إن حملة التسميم الروسية انطلقت هذا العام فقط، مشيرة إلى أن بعض الضحايا ذهبوا في مواعيد غرامية ولم يعودوا أبداً، وأن آخرين تلقوا هدايا مسمومة – سواءً بعقاقير ملوثة أو مواد كحولية.",
+    "link": "https://www.bbc.com/arabic/articles/c6r7gg0jj094o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 01:49:50 GMT",
     "source": "BBC عربي",
     "category": "عالم",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "السعودية تعلن اعتراض مسيرتين استهدفتا الرياض، وتأجيل منتدى دولي للمعادن في المملكة",
-    "summary": "حذّرت وزيرة الخارجية اليمنية من تداعيات هجمات الحوثيين على الملاحة في البحر الأحمر وباب المندب، في حين أعلن التحالف بقيادة السعودية اعتراض صاروخين باليستيين أُطلقا باتجاه شرق المملكة.",
-    "link": "https://www.bbc.com/arabic/articles/c804wwp7dg62o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 18:39:31 GMT",
+    "title": "الاتحاد الأوروبي يغرّم تيك توك 1.9 مليار يورو بسبب ميزاته \"المسببة للإدمان\"",
+    "summary": "تتهم بروكسل التطبيق بتشجيع الاستخدام المفرط والإضرار بالصحة الجسدية والنفسية، خصوصاً لدى القاصرين. والشركة ترفض القرار وتعلن عزمها الطعن فيه.",
+    "link": "https://www.bbc.com/arabic/articles/c6evrrppy9kdo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 02:51:56 GMT",
     "source": "BBC عربي",
     "category": "عالم",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "هل تصبح لانا نسيبة أول امرأة تقود الأمم المتحدة؟",
-    "summary": "تعاقب على منصب الأمين العام تسعة أشخاص، جميعهم من الرجال، فهل تصبح الدبلوماسية الإماراتية لانا نسيبة أول امرأة تقود الأمم المتحدة؟",
-    "link": "https://www.bbc.com/arabic/articles/c6eq440374v2o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 18:31:10 GMT",
-    "source": "BBC عربي",
-    "category": "عالم",
-    "lang": "ar",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "تصاعد الاعتداءات على الفلسطينيين في احتجاجات اليمين الإسرائيلي وتحذيرات من انزلاق خطير",
-    "summary": "تتزايد الاعتداءات التي يتعرض لها المواطنون الفلسطينيون داخل الخط الأخضر منذ أسبوع، وذلك خلال احتجاجات يمينية على حكومة غادي آيزنكوت.",
-    "link": "https://rtarabic.com/world/1865029-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%86%D8%B2%D9%84%D8%A7%D9%82-%D8%AE%D8%B7%D9%8A%D8%B1/",
-    "published": "Thu, 17 Dec 2026 23:44:13 +0000",
+    "title": "غزة.. \"رادع\" تعلن اعتقال ثلاثة مواطنين بتهمة تحويل أموال وشراء شقق في مصر",
+    "summary": "أعلنت قوة \"رادع\" في قطاع غزة اعتقال ثلاثة مواطنين بتهمة تحويل أموال وشراء شقق في دولة مصر لصالح المدعو أشرف المنسي، الذي تتهمه بالتعاون مع إسرائيل.",
+    "link": "https://rtarabic.com/middle_east/1865151-%D8%BA%D8%B2%D8%A9-%D8%B1%D8%A7%D8%AF%D8%B9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D8%A8%D8%AA%D9%87%D9%85%D8%A9-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D9%88%D8%B4%D8%B1%D8%A7%D8%A1-%D8%B4%D9%82%D9%82-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1/",
+    "published": "Fri, 18 Dec 2026 08:56:50 +0000",
     "source": "روسيا اليوم",
     "category": "عالم",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "مودي وزيلينسكي يبحثان في بروكسل تحقيق سلام دائم في أوكرانيا",
-    "summary": "بحث رئيس الوزراء الهندي ناريندرا مودي، خلال المفاوضات التي جرت في بروكسل مع فلاديمير زيلينسكي، سبل تحقيق سلام دائم في أوكرانيا.‪",
-    "link": "https://rtarabic.com/world/1864897-%D9%85%D9%88%D8%AF%D9%8A-%D9%88%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D9%81%D9%8A-%D8%A8%D8%B1%D9%88%D9%83%D8%B3%D9%84-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%B3%D9%84%D8%A7%D9%85-%D8%AF%D8%A7%D8%A6%D9%85-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7/",
-    "published": "Thu, 17 Dec 2026 23:43:48 +0000",
+    "title": "فضيحة كبرى تضرب السفارة الإيطالية في مصر",
+    "summary": "كشفت صحيفة \"لا ريبوبليكا\" الإيطالية عن تحقيقات تجريها نيابة روما بشأن شبهات تسهيل الهجرة غير الشرعية إلى إيطاليا عبر القنصلية الإيطالية في القاهرة.",
+    "link": "https://rtarabic.com/middle_east/1865146-%D9%81%D8%B6%D9%8A%D8%AD%D8%A9-%D9%83%D8%A8%D8%B1%D9%89-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1/",
+    "published": "Fri, 18 Dec 2026 08:45:43 +0000",
     "source": "روسيا اليوم",
     "category": "عالم",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "ترامب يتهم بايدن بمنح كييف أسلحة بقيمة 350 مليار دولار",
-    "summary": "اتهم الرئيس الأمريكي دونالد ترامب، مجدداً، سلفه جو بايدن بتقديم أسلحة لأوكرانيا بقيمة 350 مليار دولار دون مقابل.",
-    "link": "https://rtarabic.com/world/1865020-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%A8%D8%A7%D9%8A%D8%AF%D9%86-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%84%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A3%D9%84%D8%AD%D9%82%D8%AA-%D8%A3%D8%B6%D8%B1%D8%A7%D8%B1%D8%A7-%D8%AC%D8%B3%D9%8A%D9%85%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A/",
-    "published": "Thu, 17 Dec 2026 23:37:50 +0000",
+    "title": "سيناريو مثير يقود سيدات روسيا إلى المرحلة الحاسمة من كأس العالم لكرة الماء",
+    "summary": "تأهل المنتخب الروسي للسيدات لكرة الماء إلى المرحلة الثانية من كأس العالم، بعدما حل وصيف المجموعة الثانية برصيد 4 نقاط في التصفيات التي استضافتها مدينة كويمبرا البرتغالية.",
+    "link": "https://rtarabic.com/sport/1865144-%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88-%D9%85%D8%AB%D9%8A%D8%B1-%D9%8A%D9%82%D9%88%D8%AF-%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D9%85%D8%A9-%D9%85%D9%86-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%A1/",
+    "published": "Fri, 18 Dec 2026 08:40:42 +0000",
     "source": "روسيا اليوم",
     "category": "عالم",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "مدفيديف: حظر التأشيرات الأوروبية وسام على صدور ملايين الروس",
-    "summary": "وصف نائب رئيس مجلس الأمن الروسي دميتري مدفيديف قرار الاتحاد الأوروبي حظر إصدار التأشيرات للمشاركين في العملية العسكرية الخاصة في أوكرانيا بأنه \"خبر ممتاز\".",
-    "link": "https://rtarabic.com/world/1865028-/",
-    "published": "Thu, 17 Dec 2026 23:30:08 +0000",
+    "title": "حريق ضخم يلتهم قصرا فاخرا في ولاية أريزونا الأمريكية",
+    "summary": "اندلع حريق في قصر فاخر بمدينة جوديير غرب ولاية أريزونا الأمريكية ما أدى إلى احتراق المنزل الذي تبلغ مساحته نحو 15 ألف قدم مربعة، وتقدر قيمته بنحو 2.84 مليون دولار.",
+    "link": "https://rtarabic.com/funny/1865127-%D8%AD%D8%B1%D9%8A%D9%82-%D8%B6%D8%AE%D9%85-%D9%8A%D9%84%D8%AA%D9%87%D9%85-%D9%82%D8%B5%D8%B1%D8%A7-%D9%81%D8%A7%D8%AE%D8%B1%D8%A7-%D9%81%D9%8A-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%A3%D8%B1%D9%8A%D8%B2%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9/",
+    "published": "Fri, 18 Dec 2026 08:38:13 +0000",
     "source": "روسيا اليوم",
     "category": "عالم",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "غروندبرغ يبحث في إيران احتواء التصعيد العسكري في اليمن - الجزيرة نت",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWjJSS3FydVJoN19FdGE0Z1Z0Q3JfclhIX215ai1wOGZLeTB1eElSeU5GX1had0xCTmszZG5uRGlhNkhCRDhveEFhRERlcVppYkZURDByM0RLZnVhalN0Rko5ajRReElKaU42MTZGU1B0TTNMUHo1a04zUFI4TnJsai01ZmZXa01LQnlETlpyaUpKZHI1czlNT0JBaE5Xajh5Z2ZqNWpMTU1QYWwzVmJCTWp4VTJLeDRJR0pPamFscG5hQm9hdkcycjU4R19iZlNVUHl4ZjU5em5NcW81YmIzQURhVlVYeVFCVXZYUmdKNV9hTmJ0TExxSmp4T185UWt6TjB4UTJuLXhBdGtZUFc4MGNXb191UkFBY1RDN1ZkMHRyYk0ySm82TnVzSnJ5WEVsclp3VFZuQkwxWE1DaUw2cFZ4WFg0NEkzMWRqdExQNXlpeFoyUkZiOFZ1OA?oc=5\" target=\"_blank\">غروندبرغ يبحث في إيران احتواء التصعيد العسكري في اليمن</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الجزيرة نت</font>",
-    "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWjJSS3FydVJoN19FdGE0Z1Z0Q3JfclhIX215ai1wOGZLeTB1eElSeU5GX1had0xCTmszZG5uRGlhNkhCRDhveEFhRERlcVppYkZURDByM0RLZnVhalN0Rko5ajRReElKaU42MTZGU1B0TTNMUHo1a04zUFI4TnJsai01ZmZXa01LQnlETlpyaUpKZHI1czlNT0JBaE5Xajh5Z2ZqNWpMTU1QYWwzVmJCTWp4VTJLeDRJR0pPamFscG5hQm9hdkcycjU4R19iZlNVUHl4ZjU5em5NcW81YmIzQURhVlVYeVFCVXZYUmdKNV9hTmJ0TExxSmp4T185UWt6TjB4UTJuLXhBdGtZUFc4MGNXb191UkFBY1RDN1ZkMHRyYk0ySm82TnVzSnJ5WEVsclp3VFZuQkwxWE1DaUw2cFZ4WFg0NEkzMWRqdExQNXlpeFoyUkZiOFZ1OA?oc=5",
-    "published": "Thu, 17 Dec 2026 15:53:59 GMT",
+    "title": "عناوين الصحف الصادرة اليوم | AlMada - أخبار لبنان والعالم - Howl.Link",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE42VzVTMHEzakZhV3FFSnFpblZpZGdCVTBQSWM2Yk9sazN3TXZVNXZWXzVqdDYySjdzd0lB?oc=5\" target=\"_blank\">عناوين الصحف الصادرة اليوم | AlMada - أخبار لبنان والعالم</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE42VzVTMHEzakZhV3FFSnFpblZpZGdCVTBQSWM2Yk9sazN3TXZVNXZWXzVqdDYySjdzd0lB?oc=5",
+    "published": "Fri, 18 Dec 2026 05:37:52 GMT",
     "source": "أخبار جوجل (اليمن)",
     "category": "اليمن",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
+  },
+  {
+    "title": "أسرار الصحف الصادرة اليوم | AlMada - أخبار لبنان والعالم - Howl.Link",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE5HOUh4M3ZvX0Q2XzVweEpsbW84QXhacFdxTDk3U1FlTHZtbERwUnp1c29aUkF6ei1lbDN3?oc=5\" target=\"_blank\">أسرار الصحف الصادرة اليوم | AlMada - أخبار لبنان والعالم</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5HOUh4M3ZvX0Q2XzVweEpsbW84QXhacFdxTDk3U1FlTHZtbERwUnp1c29aUkF6ei1lbDN3?oc=5",
+    "published": "Fri, 18 Dec 2026 05:37:45 GMT",
+    "source": "أخبار جوجل (اليمن)",
+    "category": "اليمن",
+    "lang": "ar",
+    "fetched_at": 1797585639
   },
   {
     "title": "ارتفاع عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟ - Masrawy",
@@ -737,26 +707,16 @@
     "source": "أخبار جوجل (اليمن)",
     "category": "اليمن",
     "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   },
   {
-    "title": "ملخص وأهداف مباراة ريال مدريد ضد ريال أفيلا اليوم في كأس ملك إسبانيا - 365Scores",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwJBVV95cUxPSGVLbkdKMXBsWUoyQUVOQUZhdkhRUGtWVko4WGxya1ZiMWx3RnRiVWVUVGZsZDU1OEtNOU8tTWs2ajhQSGdKNEZCaVNxUTd2Nk5GZGpJY1hMTGRMZzFTYkdmLUREODJXVFY5M0NURlg5OVZwLVBjVXNXN1dlOVJBU0gwR1NGMVhFTUdVYlM3NFpHN2wwdUtuRmdrRktfREFpZWtNX1EzUjJjN19KSnhaV2luYnBuZmQtX2M5bjZVOHpQNGpxSEFpN1U5TWk0Y0tYRktfVnpMbU95RmI2b1lqS0NMZjhaYjJfSTU4a1p5aTFmVF9hR3N0Z0ZwcG5VWWdIQnNqOGljc1dRcXgxQjR3eVZDSEJTU2xOOEl5NEpDdFZHamZZRlNub09qUzFYdm04bXVXRVpXSm9WeC11TWRmZ2NlQXNaMG1MaVNWYVA1MA?oc=5\" target=\"_blank\">ملخص وأهداف مباراة ريال مدريد ضد ريال أفيلا اليوم في كأس ملك إسبانيا</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">365Scores</font>",
-    "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPSGVLbkdKMXBsWUoyQUVOQUZhdkhRUGtWVko4WGxya1ZiMWx3RnRiVWVUVGZsZDU1OEtNOU8tTWs2ajhQSGdKNEZCaVNxUTd2Nk5GZGpJY1hMTGRMZzFTYkdmLUREODJXVFY5M0NURlg5OVZwLVBjVXNXN1dlOVJBU0gwR1NGMVhFTUdVYlM3NFpHN2wwdUtuRmdrRktfREFpZWtNX1EzUjJjN19KSnhaV2luYnBuZmQtX2M5bjZVOHpQNGpxSEFpN1U5TWk0Y0tYRktfVnpMbU95RmI2b1lqS0NMZjhaYjJfSTU4a1p5aTFmVF9hR3N0Z0ZwcG5VWWdIQnNqOGljc1dRcXgxQjR3eVZDSEJTU2xOOEl5NEpDdFZHamZZRlNub09qUzFYdm04bXVXRVpXSm9WeC11TWRmZ2NlQXNaMG1MaVNWYVA1MA?oc=5",
-    "published": "Thu, 17 Dec 2026 22:04:15 GMT",
+    "title": "غروندبرغ يبحث في إيران احتواء التصعيد العسكري في اليمن - الجزيرة نت",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWjJSS3FydVJoN19FdGE0Z1Z0Q3JfclhIX215ai1wOGZLeTB1eElSeU5GX1had0xCTmszZG5uRGlhNkhCRDhveEFhRERlcVppYkZURDByM0RLZnVhalN0Rko5ajRReElKaU42MTZGU1B0TTNMUHo1a04zUFI4TnJsai01ZmZXa01LQnlETlpyaUpKZHI1czlNT0JBaE5Xajh5Z2ZqNWpMTU1QYWwzVmJCTWp4VTJLeDRJR0pPamFscG5hQm9hdkcycjU4R19iZlNVUHl4ZjU5em5NcW81YmIzQURhVlVYeVFCVXZYUmdKNV9hTmJ0TExxSmp4T185UWt6TjB4UTJuLXhBdGtZUFc4MGNXb191UkFBY1RDN1ZkMHRyYk0ySm82TnVzSnJ5WEVsclp3VFZuQkwxWE1DaUw2cFZ4WFg0NEkzMWRqdExQNXlpeFoyUkZiOFZ1OA?oc=5\" target=\"_blank\">غروندبرغ يبحث في إيران احتواء التصعيد العسكري في اليمن</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الجزيرة نت</font>",
+    "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWjJSS3FydVJoN19FdGE0Z1Z0Q3JfclhIX215ai1wOGZLeTB1eElSeU5GX1had0xCTmszZG5uRGlhNkhCRDhveEFhRERlcVppYkZURDByM0RLZnVhalN0Rko5ajRReElKaU42MTZGU1B0TTNMUHo1a04zUFI4TnJsai01ZmZXa01LQnlETlpyaUpKZHI1czlNT0JBaE5Xajh5Z2ZqNWpMTU1QYWwzVmJCTWp4VTJLeDRJR0pPamFscG5hQm9hdkcycjU4R19iZlNVUHl4ZjU5em5NcW81YmIzQURhVlVYeVFCVXZYUmdKNV9hTmJ0TExxSmp4T185UWt6TjB4UTJuLXhBdGtZUFc4MGNXb191UkFBY1RDN1ZkMHRyYk0ySm82TnVzSnJ5WEVsclp3VFZuQkwxWE1DaUw2cFZ4WFg0NEkzMWRqdExQNXlpeFoyUkZiOFZ1OA?oc=5",
+    "published": "Thu, 17 Dec 2026 15:53:59 GMT",
     "source": "أخبار جوجل (اليمن)",
     "category": "اليمن",
     "lang": "ar",
-    "fetched_at": 1797553250
-  },
-  {
-    "title": "7 أخبار رياضية لاتفوتك اليوم - اليوم السابع",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgJBVV95cUxPdHZwWDB2S1AwbG42Ym9jV0tOSUM0UUdDVWFmYi02cGZZd1ZIczBZWExUbThjMGxYSHlkdklQVHBHTTAtZ0VMWmZuZENYQXkzeGRxWjR4a0xnNTFFMGdfZVFpaFF2NE5WZzFSNUVuTzUzemhBV3RGcnVITjltdTVzRFNkWjVGN1lPWlFYQ0xzSmNLYTc4Z1hWMlJaZkdXTlE4Z09pOGJJNDBKUXdxUlIyTGM0eXI1Zk1FUTBqX004bklYT05ONEM5QXN4S2dVWnVLQWtRc3lkT3hkendBcHpxQlFHTS1PNlpJcEdjUFI5ejJ3RFJkOFBUQ3lKRVd3dnZFM0FBdFhvWUNyU252T0c4cG5GSk5ZUHNNT3fSAZQCQVVfeXFMTThlR1RzTEFkMVZ4MzZNUXJUNERKYzdXb2R3bzRmeXVNUDNQOTBRTjRKRm04V2NIdGNWMkxFTnYxU3pscDlzZlhLUGVhWVNVZjJlNXlaVXdTMEFjdHE2eDNEeVp2T2ViOGtNaFduSnp6LTE1OTBMaU42ZUxrWGtpaGlwLU1ZS0wtb1RnNEJLOHBCWFZmTGxVbFpzQmlkOC1tdjBDRy1rZ1Y1TFNvdWFlSFhnOWhDYzU4ZkIwUmgtWWVIUjZwa1JSWGZtSEdoTUxETmVMM2V0TEV4RHBCdWgxVHVCTnlqZ2RJYS1SMUtNYnFGMGhhMWI4aEpucV9QcVNDOTVtejY5QkRkSGkzWkxIeUVXRDEx?oc=5\" target=\"_blank\">7 أخبار رياضية لاتفوتك اليوم</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdHZwWDB2S1AwbG42Ym9jV0tOSUM0UUdDVWFmYi02cGZZd1ZIczBZWExUbThjMGxYSHlkdklQVHBHTTAtZ0VMWmZuZENYQXkzeGRxWjR4a0xnNTFFMGdfZVFpaFF2NE5WZzFSNUVuTzUzemhBV3RGcnVITjltdTVzRFNkWjVGN1lPWlFYQ0xzSmNLYTc4Z1hWMlJaZkdXTlE4Z09pOGJJNDBKUXdxUlIyTGM0eXI1Zk1FUTBqX004bklYT05ONEM5QXN4S2dVWnVLQWtRc3lkT3hkendBcHpxQlFHTS1PNlpJcEdjUFI5ejJ3RFJkOFBUQ3lKRVd3dnZFM0FBdFhvWUNyU252T0c4cG5GSk5ZUHNNT3fSAZQCQVVfeXFMTThlR1RzTEFkMVZ4MzZNUXJUNERKYzdXb2R3bzRmeXVNUDNQOTBRTjRKRm04V2NIdGNWMkxFTnYxU3pscDlzZlhLUGVhWVNVZjJlNXlaVXdTMEFjdHE2eDNEeVp2T2ViOGtNaFduSnp6LTE1OTBMaU42ZUxrWGtpaGlwLU1ZS0wtb1RnNEJLOHBCWFZmTGxVbFpzQmlkOC1tdjBDRy1rZ1Y1TFNvdWFlSFhnOWhDYzU4ZkIwUmgtWWVIUjZwa1JSWGZtSEdoTUxETmVMM2V0TEV4RHBCdWgxVHVCTnlqZ2RJYS1SMUtNYnFGMGhhMWI4aEpucV9QcVNDOTVtejY5QkRkSGkzWkxIeUVXRDEx?oc=5",
-    "published": "Wed, 16 Dec 2026 14:08:00 GMT",
-    "source": "أخبار جوجل (اليمن)",
-    "category": "اليمن",
-    "lang": "ar",
-    "fetched_at": 1797553250
+    "fetched_at": 1797585639
   }
 ]
